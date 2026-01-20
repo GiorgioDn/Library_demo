@@ -1,0 +1,74 @@
+```
+Base URL: http://localhost:8080
+
+
+BOOKS
+- GET    /api/books
+  -> Retrieves all books. Response: 200 OK, application/json (List<BookDTO>)
+  Controller: com.academy.demo.controllers.BookController (GET /api/books)
+
+- GET    /api/books/{id}
+  -> Retrieves a book by ID. Response: 200 OK + BookDTO or 404 Not Found
+  Path param: id (Long)
+
+- POST   /api/books
+  -> Creates a new book. Body: BookDTO (title, isbn, publicationYear, authorId, genreId)
+  Response: 201 Created + BookDTO
+
+- PUT    /api/books/{id}
+  -> Updates an existing book. Body: BookDTO
+  Response: 200 OK + BookDTO or 404 Not Found
+
+- DELETE /api/books/{id}
+  -> Deletes a book. Response: 204 No Content or 404 Not Found
+
+
+AUTHORS
+- GET    /api/authors
+  -> Retrieves all authors. Response: 200 OK, application/json (List<AuthorDTO>)
+  Controller: com.academy.demo.controllers.AuthorController (GET /api/authors)
+
+- GET    /api/authors/{id}
+  -> Retrieves an author by ID. Response: 200 OK + AuthorDTO or 404 Not Found
+  Path param: id (Long)
+
+- POST   /api/authors
+  -> Creates a new author. Body: AuthorDTO (firstName, lastName, birthDate)
+  Response: 201 Created + AuthorDTO
+
+- PUT    /api/authors/{id}
+  -> Updates an author. Body: AuthorDTO
+  Response: 200 OK + AuthorDTO or 404 Not Found
+
+- DELETE /api/authors/{id}
+  -> Deletes an author. Response: 204 No Content or 404 Not Found
+
+
+GENRES
+- GET    /api/genres
+  -> Retrieves all genres. Response: 200 OK, application/json (List<GenreDTO>)
+  Controller: com.academy.demo.controllers.GenreController (GET /api/genres)
+
+- GET    /api/genres/{id}
+  -> Retrieves a genre by ID. Response: 200 OK + GenreDTO or 404 Not Found
+  Path param: id (Long)
+
+- POST   /api/genres
+  -> Creates a new genre. Body: GenreDTO (name, description)
+  Response: 201 Created + GenreDTO
+
+- PUT    /api/genres/{id}
+  -> Updates a genre. Body: GenreDTO
+  Response: 200 OK + GenreDTO or 404 Not Found
+
+- DELETE /api/genres/{id}
+  -> Deletes a genre. Response: 204 No Content or 404 Not Found
+
+
+DOCUMENTATION / UTILITIES
+- GET /v3/api-docs
+  -> OpenAPI JSON (springdoc)
+
+- GET /swagger-ui.html
+  -> Swagger UI (springdoc)
+```
